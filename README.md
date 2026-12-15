@@ -36,3 +36,4 @@ It is my hope that you benefit greatly from this information, that your career i
 
 ## License
 
+This content is published under the CC BY-SA 4.0 license (see LICENSE.md for more information). This means that you may use this content for derivative works, provided you share them under the same license and you give appropriate credit to me. My desire in this is that others might find this work and benefit from it, and that you may derive the maximum benefit as well. Under this license, you may use this content for commercial gain.
